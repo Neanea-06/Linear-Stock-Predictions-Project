@@ -14,10 +14,11 @@
 ## ⚙️ เทคโนโลยีที่ใช้
 - Python  
 - NumPy, Pandas  
-- scikit-learn  
-- Matplotlib  
+- matplotlib.pyplot 
+- sklearn.linear_model
+- sklearn.svm
 
 ## 🚀 วิธีใช้งาน
 1. ติดตั้งไลบรารีที่จำเป็น  
    ```bash
-   pip install -r requirements.txt
+   pip install -r libary.txt
