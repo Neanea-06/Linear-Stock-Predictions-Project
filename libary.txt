@@ -1,0 +1,5 @@
+pandas
+numpy
+matplotlib.pyplot
+sklearn.linear_model
+sklearn.svm
